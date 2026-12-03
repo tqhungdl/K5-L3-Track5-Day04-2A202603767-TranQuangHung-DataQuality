@@ -8,7 +8,7 @@
 | Cơ quan và quyết định | … | … | … |
 | Chính sách và tiêu chuẩn | … | … | … |
 | Metadata và glossary | … | … | … |
-| Chất lượng dữ liệu | … | … | … |
+| Chất lượng dữ liệu | 3 | capstone/chat-luong/dq_rules.sql, capstone/chat-luong/sla.csv | Xác minh khâu xuất sai đơn vị và diễn tập chặn đầu ra theo hợp đồng. |
 | Bảo vệ dữ liệu cá nhân | … | … | … |
 
 Chiều nhóm muốn nâng trước khi hết khóa, và vì sao: …

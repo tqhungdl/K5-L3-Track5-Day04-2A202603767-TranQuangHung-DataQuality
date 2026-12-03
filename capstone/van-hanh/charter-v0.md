@@ -22,19 +22,15 @@ Chép bảng RACI nhóm làm ở Ngày 2 vào đây ở Ngày 12.
 
 ## Lineage và chất lượng dữ liệu
 
-Điền ở Ngày 4.
-
-> Thay dòng "Điền ở Ngày 4." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Owner chương trình chất lượng dữ liệu (chức danh): <một chức danh, không phải đơn vị hay Data Engineering>
-> - CDE trọng yếu và số quy tắc của mỗi CDE: <từ capstone/chat-luong/quy-tac-cde.md>
-> - Mức sự cố 1/2/3 và SLA khoanh vùng: <từ capstone/chat-luong/sla.csv>
-> - Quy tắc nào chặn pipeline, quy tắc nào chỉ cảnh báo, và vì sao: <...>
-> - Lineage cột và thay đổi nguồn nguy hiểm nhất: <link capstone/chat-luong/lineage-cot.md>
-> - Hợp đồng với bên cung cấp: số ngày báo trước khi đổi kiểu hoặc đơn vị: <...>
-> - Chi phí một lỗi theo quy tắc 1-10-100 (phòng ngừa, sửa, để lọt): <một ví dụ của CaseCo>
-> - Kết quả do trợ lý AI nháp được duyệt thế nào (skill caseco-dq-rule, caseco-dq-incident): <...>
-> - Nhịp rà quy tắc và ngưỡng: <...>
+- Đề xuất Trưởng khối Vận hành sở hữu chương trình chất lượng dữ liệu.
+- [Thẻ quy tắc](../chat-luong/quy-tac-cde.md) gồm 3 quy tắc giá cước, 2 trạng thái, 2 mã tài xế, 1 kênh, 2 số tiền, 1 đơn vị thanh toán và 4 quy tắc bổ trợ về mã chuyến và thời điểm.
+- [SLA khoanh vùng](../chat-luong/sla.csv) là 2 giờ cho mức 1, 8 giờ cho mức 2 và 24 giờ cho mức 3.
+- DQ-R03 và DQ-R11 chặn đầu ra dùng chuyến sai trạng thái hoặc bị nhân bản. DQ-R08 và DQ-R09 chặn xuất doanh thu khi sai đơn vị hoặc lệch đối soát. DQ-R02 và DQ-R10 cảnh báo để xác minh giá thấp và theo dõi độ trễ. Các quy tắc còn lại cách ly dòng lỗi.
+- Theo [lineage cấp cột](../chat-luong/lineage-cot.md), đổi đơn vị thanh toán có thể làm mỗi khoản ghi theo nghìn VND chỉ còn một phần nghìn giá trị khi tổng hợp.
+- [Hợp đồng](../chat-luong/hop-dong-chat-luong.md) đề xuất thời hạn báo trước 14 ngày lịch khi đổi kiểu hoặc đơn vị.
+- Ước lượng 1–10–100 cho lỗi đơn vị. Nếu kiểm đơn vị khi xuất tốn 1 đơn vị công, sửa và tái xuất tốn 10, còn để lọt tới báo cáo có thể tốn 100 để đối soát và sửa quyết định dựa trên số cũ.
+- Steward đối chiếu bản nháp của skill quy tắc và skill sự cố với hợp đồng, kết quả SQL và dữ kiện. Owner nghiệp vụ duyệt ngưỡng, hành động và kết luận sự cố. Trưởng Data Engineering xác nhận cách triển khai.
+- Đề xuất rà quy tắc mỗi tháng, sau sự cố mức 1 và khi nguồn đổi kiểu hoặc đơn vị.
 
 ## Bảo vệ dữ liệu cá nhân
 

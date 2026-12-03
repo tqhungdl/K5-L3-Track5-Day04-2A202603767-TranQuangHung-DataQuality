@@ -10,8 +10,10 @@
 
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Phần việc trước Ngày 5 |
 |---:|---|---|---|---|
-| 1 | | | | |
+| 1 | tqhungdl | | | Cần xác nhận phân công Ngày 4 |
 | 2 | | | | |
+
+Tên GitHub trên được đối chiếu với fork hiện tại và TEAM.md Ngày 3. Nhóm cần xác nhận danh sách thành viên, lớp, vai và đóng góp của Ngày 4.
 
 ## Vai trong ba chu trình và Lab 4
 
