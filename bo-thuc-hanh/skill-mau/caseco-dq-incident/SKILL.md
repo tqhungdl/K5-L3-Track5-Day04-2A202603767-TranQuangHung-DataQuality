@@ -1,6 +1,6 @@
 ---
 name: caseco-dq-incident
-description: TODO 1 · Skill này ghi sự cố chất lượng dữ liệu vào nhật ký và tìm nguyên nhân gốc bằng 5 lần hỏi vì sao. Khi nào dùng? Liệt kê từ khóa.
+description: 
 ---
 
 # Nhật ký sự cố và nguyên nhân gốc CaseCo
